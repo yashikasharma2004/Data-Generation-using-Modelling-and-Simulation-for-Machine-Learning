@@ -91,10 +91,11 @@ Based on the simulation data, the models performed as follows:
 ## 📁 Repository Contents
 | File | Description |
 | :--- | :--- |
-| `hospital_flow_prediction.ipynb` | Main Colab notebook containing code |
-| `hospital_sim_data_yashika.csv` | Simulation-generated dataset (1000 samples) |
-| `ml_results_yashika.csv` | Model comparison results and metrics |
-| `model_comparison.png` | R² Score comparison graph |
+| `modeling.ipynb` | Main Colab notebook containing code |
+| `sim_results.csv` | Simulation-generated dataset (1000 samples) |
+| `ml_performance_results.csv` | Model comparison results and metrics |
+| `model_comparison_plot.png` | R² Score comparison graph |
+| `correlation_heatmap.png` | Feature correlation visualization |
 | `README.md` | Project documentation |
 
 ---
